@@ -28,7 +28,13 @@ A Spring Boot web app for collecting course feedback. Users create feedback form
 
 ### Configuration
 
-Mail settings are in `src/main/resources/application.properties`. Replace `spring.mail.host`, `spring.mail.username` and `spring.mail.password` with your own SMTP details. The notification recipient is set in `FeedbackController`.
+Mail settings are in `src/main/resources/application.properties`. Set `spring.mail.host` and `spring.mail.username` to your SMTP details, and provide the password through the `MAIL_PASSWORD` environment variable:
+
+```bash
+export MAIL_PASSWORD=your-smtp-password
+```
+
+The notification recipient is set in `FeedbackController`.
 
 ### Run
 
